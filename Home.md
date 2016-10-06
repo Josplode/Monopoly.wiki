@@ -5,4 +5,5 @@ Comment out the ssl lines in application.properties like so to disable the overk
 \#server.ssl.key-store:monopolycrt.pfx
 
 \#server.ssl.key-store-password:nopass
+
 \#server.ssl.keyStoreType:PKCS12
